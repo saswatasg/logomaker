@@ -6,13 +6,15 @@ on:
 
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    # Ubuntu 24.04 still ships builds of the older Pythons the README promises (3.8+); ubuntu-latest no longer does.
+    runs-on: ubuntu-24.04
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.9", "3.12"]
+        python: ["3.8", "3.9", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - name: Smoke test every script
