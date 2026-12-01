@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 500"><defs><style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-2 {
+        fill: #b5b9bc;
+      }
+    </style><linearGradient id="linear-gradient" x1="404.201" y1="420.7" x2="234.351" y2="943.45" gradientTransform="translate(0 -428)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6cf" /><stop offset=".5" stop-color="#09c" /><stop offset="1" stop-color="#069" /></linearGradient></defs><polygon class="cls-1" points="269.9 500 209.2 500 371.3 0 432 0 269.9 500" /><path class="cls-2" d="M449.7,0l-69.7,217V500h90V0h-20.3ZM0,0V500H75V200.5l95.6,299.5h21.7l42.1-129.7L120.4,0H0Z" /></svg>

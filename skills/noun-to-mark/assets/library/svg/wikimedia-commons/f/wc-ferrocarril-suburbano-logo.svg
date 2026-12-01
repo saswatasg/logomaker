@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" data-name="Capa 1" viewBox="0 0 866.6 863.1"><defs><style>
+      .cls-1 {
+        fill: #ffffff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #ececec;
+      }
+
+      .cls-3 {
+        stroke: #ececec;
+        stroke-miterlimit: 10;
+        stroke-width: .2px;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-4 {
+        stroke: #ffffff;
+        stroke-width: .2px;
+      }
+    </style></defs><path class="cls-1" d="m 858.138,814.547 c 0,23.137 -18.736,41.84 -41.778,41.84 H 50.241 c -23.15,0 -41.778,-18.704 -41.778,-41.84 V 48.553 c 0,-23.137 18.736,-41.84 41.778,-41.84 H 816.251 c 23.15,0 41.778,18.704 41.778,41.84 V 814.655 Z" style="fill:#ffffff;stroke:#9a9a9a;stroke-width:16.925;stroke-linecap:square;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill" /><style type="text/css">
+	.st0{fill:#be1c00;}
+</style><path class="st0" d="M 734.387,367.515 H 573.001 558.32 293.599 v 0 h -5.873 C 308.958,307.547 366.103,264.631 433.3,264.631 c 56.468,0 105.821,30.38 132.812,75.554 H 727.272 C 688.309,214.826 571.42,123.8 433.3,123.8 c -169.968,0 -307.75,137.782 -307.75,307.75 0,16.037 1.242,31.848 3.614,47.32 h 174.938 v 0 l 274.66,0.452 C 557.416,539.065 500.384,581.755 433.3,581.755 c -56.468,0 -105.821,-30.38 -132.7,-75.554 H 134.698 C 168.014,640.029 289.081,739.3 433.3,739.3 c 169.968,0 307.75,-137.782 307.75,-307.75 0,-22.023 -2.372,-43.367 -6.663,-64.035 z" style="stroke-width:1.1293" /></svg>

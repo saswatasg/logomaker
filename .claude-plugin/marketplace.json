@@ -1,0 +1,21 @@
+{
+  "name": "noun-to-mark-logo-design",
+  "owner": {
+    "name": "Saswata Subhra Sengupta",
+    "url": "https://github.com/saswatasg"
+  },
+  "metadata": {
+    "description": "A designer's logo process as an AI skill: brand noun list, rough sketches, 15 black-and-white marks, three directions, final files, with you deciding at every gate.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "noun-to-mark",
+      "source": "./",
+      "description": "Design a logo the way a working brand designer runs a client project, with you as the client. Stops at every client decision.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": ["logo", "logo-design", "branding", "brand-identity", "brand-mark", "svg", "design-process", "agent-skills"]
+    }
+  ]
+}

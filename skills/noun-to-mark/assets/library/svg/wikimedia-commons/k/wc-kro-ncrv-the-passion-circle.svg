@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" data-name="Laag 2" viewBox="0 0 162.71 162.5"><defs><style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #ff6d61;
+      }
+
+      .cls-3 {
+        fill: url(#Naamloos_verloop);
+      }
+    </style><radialGradient id="Naamloos_verloop" data-name="Naamloos verloop" cx="81.35" cy="996.75" fx="81.35" fy="996.75" r="80.9" gradientTransform="translate(0 -916)" gradientUnits="userSpaceOnUse"><stop offset=".67" stop-color="#ff009e" /><stop offset=".68" stop-color="#ed009a" /><stop offset=".69" stop-color="#c40090" /><stop offset=".71" stop-color="#9f0088" /><stop offset=".73" stop-color="#7e0080" /><stop offset=".75" stop-color="#63007a" /><stop offset=".77" stop-color="#4d0075" /><stop offset=".8" stop-color="#3c0071" /><stop offset=".83" stop-color="#30006e" /><stop offset=".87" stop-color="#29006d" /><stop offset="1" stop-color="#28006d" /></radialGradient></defs><g data-name="Layer 1"><path class="cls-3" d="M81.2,0C36.33,.03-.03,36.43,0,81.3c.02,39.58,28.56,73.38,67.57,80.04V92.91h-29.8v-26.28h30.06v-27.63h26.29v27.73h30.51v26.27h-30.48v68.5c44.32-7.02,74.56-48.64,67.54-92.96C155.43,28.98,121.26-.12,81.2,0Z" /><circle class="cls-2" cx="81.2" cy="81.25" r="32.5" /><path class="cls-1" d="M124.63,93v-26.27h-30.51v-27.73h-26.29v27.63h-30.06v26.28h29.8v68.43c8.79,1.51,17.77,1.55,26.58,.12V93h30.48Z" /></g></svg>

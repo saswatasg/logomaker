@@ -1,0 +1,49 @@
+{
+  "brand": "Ridgeback Cycles",
+  "direction": "A",
+  "title": "Switchback R",
+  "rationale": "The R's leg is a hairpin road climbing a hill: the town's hills and the shop's promise to get you up them. Built from the initial R and the switchback road on the noun list.",
+  "nouns": ["R", "switchback road", "hills"],
+
+  "mark": "mark.svg",
+  "mark_on_dark": null,
+
+  "palette": [
+    {"name": "Trail Green", "hex": "#1E5B47", "role": "primary"},
+    {"name": "Brake Orange", "hex": "#F26B2A", "role": "accent"},
+    {"name": "Ink", "hex": "#1B1D1F", "role": "dark"},
+    {"name": "Chalk", "hex": "#F4F1EA", "role": "light"}
+  ],
+
+  "typeface": {
+    "family": "Space Grotesk",
+    "weight": 700,
+    "case": "upper",
+    "tracking": "0.06em",
+    "licence": "SIL Open Font License (Google Fonts)"
+  },
+  "wordmark": {"text": "Ridgeback", "secondary": "Cycles"},
+
+  "lockups": {"horizontal": null, "stacked": null},
+
+  "family": [
+    {"label": "Badge", "svg": "badge.svg"},
+    {"label": "Small-size icon", "svg": "icon-small.svg"}
+  ],
+
+  "pattern": {
+    "svg": null,
+    "marks": ["mark.svg"],
+    "layout": "halfdrop",
+    "tile": 140,
+    "scale": 0.5,
+    "rotate": 0,
+    "color": "accent",
+    "bg": "primary",
+    "opacity": 1
+  },
+
+  "hat": {"cap": "dark", "thread": "light", "mark": null},
+
+  "mockups": ["card", "app-icon", "sign"]
+}

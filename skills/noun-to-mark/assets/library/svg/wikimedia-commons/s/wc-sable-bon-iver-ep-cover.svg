@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><filter id="a" x="-0.173" y="-0.173" width="1.345" height="1.345" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15.711255" /></filter></defs><path d="m0 0h600v600h-600z" /><path d="m190.8 190.8h218.4v218.4h-218.4z" fill="#fd947f" filter="url(#a)" opacity=".3092" style="mix-blend-mode:normal" /><path d="m200 200h200v200h-200z" fill="#fd947f" /></svg>

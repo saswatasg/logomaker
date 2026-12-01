@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 250 250"><defs><style type="text/css">
+   
+    .fil0 {fill:#B8192B}
+    .fil1 {fill:#FEF200}
+   
+  </style></defs><g><g><rect class="fil0" x="-0" y="-0" width="250.001" height="250.001" /><path class="fil1" d="M127.311 65.9c11.389,-20.182 25.377,-26.837 50.897,-26.837 28.175,0 57.252,27.609 56.674,59.462 -0.866,47.735 -45.121,95.631 -107.716,131.51 -62.45,-36.313 -107.297,-83.913 -107.716,-131.654 -0.289,-33.01 28.498,-59.318 56.674,-59.318 25.521,0 40.303,6.438 51.187,26.837z" /><polygon class="fil0" points="55.251,80.729 118.357,80.729 118.357,94.329 77.635,94.329 77.635,134.114 118.357,134.114 118.357,147.714 55.251,147.714" /><polygon class="fil0" points="131.695,80.729 158.863,80.729 158.863,107.494 171.624,107.494 171.624,80.729 198.792,80.729 198.792,147.714 171.624,147.714 171.624,120.949 158.863,120.949 158.863,147.714 131.695,147.714" /></g></g></svg>

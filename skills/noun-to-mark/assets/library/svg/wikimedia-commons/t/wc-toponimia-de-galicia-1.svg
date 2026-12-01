@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324.14 323.36"><defs /><style>
+		tspan { white-space:pre }
+		.shp0 { fill: #eb2f00 } 
+		.shp1 { fill: #000000 } 
+		.txt2 { font-size: 30px;fill: rgb(255,255,255);font-family: "Roboto";font-style: italic; } 
+		.txt3 { font-size: 45px;letter-spacing: -2px;fill: rgb(255,255,255);font-family: "Times" } 
+	</style><g transform="translate(-28.14,-24.96)"><path class="shp0" d="m 28.14,186.64 c 0,89.3 72.56,161.68 162.07,161.68 89.51,0 162.07,-72.39 162.07,-161.68 0,-89.3 -72.56,-161.68 -162.07,-161.68 -89.51,0 -162.07,72.39 -162.07,161.68 z" style="fill:#eb2f00" /><path class="shp1" d="m 128.2,187.24 c 0,33.92 27.57,61.42 61.57,61.42 34,0 61.57,-27.5 61.57,-61.42 0,-33.92 -27.57,-61.42 -61.57,-61.42 -34,0 -61.57,27.5 -61.57,61.42 z" style="fill:#000000" /></g></svg>

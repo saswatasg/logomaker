@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 505.04 74.533"><defs><style>.cls-1 {
+        fill: url(#New_Gradient_Swatch_9);
+      }
+
+      .cls-2 {
+        fill: url(#New_Gradient_Swatch_9-2);
+      }
+
+      .cls-3 {
+        fill: url(#New_Gradient_Swatch_9-3);
+      }
+
+      .cls-4 {
+        fill: url(#New_Gradient_Swatch_9-4);
+      }
+
+      .cls-5 {
+        fill: url(#New_Gradient_Swatch_9-5);
+      }
+
+      .cls-6 {
+        fill: url(#New_Gradient_Swatch_9-6);
+      }
+
+      .cls-7 {
+        fill: url(#New_Gradient_Swatch_9-7);
+      }
+
+      .cls-8 {
+        fill: url(#New_Gradient_Swatch_9-8);
+      }
+
+      .cls-9 {
+        fill: url(#New_Gradient_Swatch_9-9);
+      }
+
+      .cls-10 {
+        fill: url(#New_Gradient_Swatch_9-10);
+      }
+
+      .cls-11 {
+        fill: url(#New_Gradient_Swatch_9-11);
+      }
+
+      .cls-12 {
+        fill: url(#New_Gradient_Swatch_9-12);
+      }</style><linearGradient id="New_Gradient_Swatch_9" x1="89.08" x2="459.37" y1="406.82" y2="595.95" data-name="New Gradient Swatch 9" gradientUnits="userSpaceOnUse"><stop stop-color="#020101" offset="0" /><stop stop-color="#31060f" offset=".12" /><stop stop-color="#a61232" offset=".4" /><stop stop-color="#e51844" offset=".54" /><stop stop-color="#ec4733" offset=".68" /><stop stop-color="#fcbd09" offset=".98" /><stop stop-color="#fdc406" offset="1" /></linearGradient><linearGradient id="New_Gradient_Swatch_9-2" x1="100.09" x2="470.38" y1="385.26" y2="574.39" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-3" x1="109.73" x2="480.01" y1="366.4" y2="555.52" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-4" x1="125.54" x2="495.82" y1="335.45" y2="524.57" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-5" x1="134.05" x2="504.34" y1="318.78" y2="507.9" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-6" x1="144.75" x2="515.03" y1="297.83" y2="486.96" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-7" x1="156.89" x2="527.18" y1="274.05" y2="463.18" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-8" x1="169.91" x2="540.19" y1="248.57" y2="437.69" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-9" x1="183.26" x2="553.55" y1="222.43" y2="411.55" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-10" x1="239.76" x2="610.04" y1="111.82" y2="300.94" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-11" x1="167.87" x2="538.15" y1="252.57" y2="441.69" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="New_Gradient_Swatch_9-12" x1="244.42" x2="614.7" y1="102.69" y2="291.82" xlink:href="#New_Gradient_Swatch_9" /><linearGradient id="linearGradient961" x1="89.08" x2="459.37" y1="406.82" y2="595.95" gradientUnits="userSpaceOnUse" xlink:href="#New_Gradient_Swatch_9" /></defs><g transform="translate(0.02 -335.62)" data-name="Ebene 2"><g data-name="Layer 1"><path class="cls-1" d="m55.86 373.12c-3.92 28.41-12.29 36.69-32.06 36.69-8.14 0-15.6-0.4-22.42-0.81a1.44 1.44 0 0 1-1.38-1.68l9.78-69.07a1.54 1.54 0 0 1 1.5-1.5c6.77-0.41 14.58-0.81 22.48-0.81 20.07 0 25.89 9.75 22.1 37.18zm-22.16-33.35c-7.1 0-13.41 0.19-19.17 0.38a0.82 0.82 0 0 0-0.82 0.7l-9 64.08c-0.11 0.45 0.16 0.73 0.61 0.73 5.77 0.11 11.5 0.3 18.42 0.3 17.13 0 24.15-7.51 27.76-33.33 3.5-24.97-1.04-32.86-17.8-32.86z" fill="url(#linearGradient961)" /><path class="cls-2" d="m82.84 338.28-9.76 69.27a1.28 1.28 0 0 1-1.4 1.32h-1.59c-1 0-1.38-0.53-1.33-1.51l9.78-69.26a1.32 1.32 0 0 1 1.46-1.22h1.59a1.11 1.11 0 0 1 1.25 1.4z" fill="url(#New_Gradient_Swatch_9-2)" /><path class="cls-3" d="m105.52 348.83-2.66 19c0 0.54 0.25 0.83 0.7 0.83l31.23 0.08a1.1 1.1 0 0 1 1.22 1.41l-0.12 0.63a1.27 1.27 0 0 1-1.4 1.32l-31.55 0.09c-0.45 0-0.63 0.16-0.73 0.61l-3.38 24.35c-0.71 4.95 1.9 8 6.82 8h28.22c1 0 1.36 0.41 1.43 1.37v0.54a1.27 1.27 0 0 1-1.37 1.36c-9.62 0.46-19.38 0.46-28.95 0.46-7.36 0-11.51-4.85-10.49-11.69l6.9-49.37c0.89-6.55 5.41-11 12.74-11 9.88 0 19.73 0 29.37 0.35 1 0.1 1.43 0.65 1.18 1.53l-0.06 0.63a1.43 1.43 0 0 1-1.51 1.22h-28.3c-5.47 0.02-8.58 3.11-9.29 8.28z" fill="url(#New_Gradient_Swatch_9-3)" /><path class="cls-4" d="m192.22 353.79-1.73 12.21a1.41 1.41 0 0 0 1.51 1.8h22.34c2.69 0 4.08 1.52 3.74 4.3l-0.21 1.55a4 4 0 0 1-4.39 3.84h-23.06a1.59 1.59 0 0 0-1.74 1.51l-3.62 26.05a4 4 0 0 1-4.32 3.82h-4.91c-2.79 0-4.18-1.63-3.82-4.41l7.52-53.84c1.37-9.1 7.27-14 16.87-14 9 0 18.32 0 26.5 0.64 2.67 0.15 3.94 1.88 3.48 4.54l-0.42 2c-0.45 2.46-1.86 3.73-4.4 3.73h-22c-5.11 0.01-6.66 1.24-7.34 6.26z" fill="url(#New_Gradient_Swatch_9-4)" /><path class="cls-5" d="m251 341.18-9 63.87c-0.36 2.55-1.76 3.82-4.31 3.82h-5c-2.79 0-4.18-1.63-3.82-4.41l9.05-63.85a3.9 3.9 0 0 1 4.31-3.73h5c2.71 0 4.1 1.52 3.77 4.3z" fill="url(#New_Gradient_Swatch_9-5)" /><path class="cls-6" d="m258 404.46 8.57-61c0.64-4.38 3.17-6.58 7.56-6.58h4.52c4.13 0 6.76 1.81 8.16 5.68l14.09 41.44c1 2.88 2.3 6.81 3.37 10.72a0.81 0.81 0 0 0 0.89 0.61c0.49 0 0.69-0.2 0.78-0.71 0.21-3.57 0.41-6.91 0.84-10.59l5.9-43.4a3.89 3.89 0 0 1 4.3-3.73h4.57c2.7 0 4.09 1.52 3.72 4.3l-8.64 61.1c-0.56 4.39-3.17 6.59-7.57 6.59h-4.53c-4.15 0-6.68-1.83-8.08-5.71l-14.68-42.65c-0.93-2.78-2-6.65-2.73-9.85-0.09-0.58-0.39-0.59-0.69-0.59-0.49 0-0.78 0.2-0.78 0.61a89 89 0 0 1-0.81 9.85l-6 44.52a4 4 0 0 1-4.39 3.82h-4.57c-2.8-0.02-4.17-1.65-3.8-4.43z" fill="url(#New_Gradient_Swatch_9-6)" /><path class="cls-7" d="m376.05 405.12-2.33-14.93a1.6 1.6 0 0 0-1.74-1.52h-23.98a1.87 1.87 0 0 0-1.86 1.21l-6.74 15.83a4.59 4.59 0 0 1-4.73 3.16h-5.12c-3.12 0-4.3-1.95-3-4.76l28.13-61.68c1.68-3.83 4.39-5.55 8.58-5.55h6.74c4.52 0 7.22 2.17 8 6.68l10.87 60.92c0.44 2.78-0.86 4.39-3.73 4.39h-4.8a3.91 3.91 0 0 1-4.29-3.75zm-22.61-27.52h16.81a1.31 1.31 0 0 0 1.44-1.73l-3.39-22.67c-0.23-1.67-0.39-3.42-0.56-5.16a1.4 1.4 0 0 0-1.52-1.43h-0.43a1.63 1.63 0 0 0-1.72 1.15c-0.69 1.8-1.41 3.55-2.15 5.32l-9.7 22.58c-0.53 1.19 0.02 1.94 1.22 1.94z" fill="url(#New_Gradient_Swatch_9-7)" /><path class="cls-8" d="m420.1 341.18-7.17 51c-0.51 3.67 0.43 5.89 5 5.89h21c2.68 0 4.08 1.4 4 4.08v2.22a3.84 3.84 0 0 1-4 4.1c-7.94 0.64-16.52 0.64-24.57 0.64-10 0-15.94-5.56-14.39-16.53l7.16-52a3.9 3.9 0 0 1 4.31-3.73h5c2.63 0.03 4.02 1.55 3.66 4.33z" fill="url(#New_Gradient_Swatch_9-8)" /><path class="cls-9" d="m501.71 337.23c2.53 0.57 3.65 2.22 3.22 4.77l-0.22 1.5c-0.34 2.55-1.84 3.73-4.4 3.73-5.37-0.2-11.52-0.29-17.25-0.29-8.78-0.09-12.46-0.09-13.7 8.62-0.86 6.27 0.69 7.24 6.31 9.22l13.33 4.74c11.08 4 13.48 10.16 12.06 20.9-2.15 16.13-9.29 19.73-27.61 19.73a109.81 109.81 0 0 1-19.34-1.66c-2.65-0.46-3.8-2.1-3.37-4.75l0.26-1.74c0.34-2.47 2-3.74 4.61-3.64 10.7 0.21 14.34 0.33 17.26 0.33 10.88 0 14-1.2 15.11-9.26 0.77-6.21-0.8-7.32-6-9.14l-13.78-5c-10.39-3.87-13.3-10.63-11.9-20.76 2.24-16.31 11-18.9 26.64-18.9a92.91 92.91 0 0 1 18.77 1.6z" fill="url(#New_Gradient_Swatch_9-9)" /></g></g></svg>

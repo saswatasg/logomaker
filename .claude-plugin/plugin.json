@@ -1,0 +1,13 @@
+{
+  "name": "noun-to-mark",
+  "description": "Design a logo the way a working brand designer runs a client project, with you as the client: kickoff questions, a brand noun list you edit and narrow, 50-100 rough sketches, 15 black-and-white marks, three developed directions (colour, type, brand family, pattern, the hat test) and final files. Stops at every client decision.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Saswata Subhra Sengupta",
+    "url": "https://github.com/saswatasg"
+  },
+  "homepage": "https://github.com/saswatasg/noun-to-mark-logo-design",
+  "repository": "https://github.com/saswatasg/noun-to-mark-logo-design",
+  "license": "MIT",
+  "keywords": ["logo", "logo-design", "branding", "brand-identity", "brand-mark", "svg", "design-process", "agent-skills"]
+}

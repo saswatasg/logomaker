@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 5057 5427"><defs><style type="text/css">
+   
+    .str0 {stroke:black;stroke-width:55.9546;stroke-linejoin:round}
+    .fil5 {fill:none}
+    .fil2 {fill:#2839AB}
+    .fil4 {fill:#AA7BE1}
+    .fil1 {fill:#D33430}
+    .fil0 {fill:#EEB011}
+    .fil3 {fill:#FBFAFF}
+    .fil6 {fill:black;fill-rule:nonzero}
+   
+  </style></defs><g><polygon class="fil0" points="3279,2406 2560,2164 2552,2922 3816,3893" /><polygon class="fil1" points="2560,2164 3279,2406 4592,1504 3012,1556" /><polygon class="fil2" points="2560,2164 3012,1556 2560,28 2121,1546" /><polygon class="fil3" points="2560,2164 2121,1546 528,1504 1836,2391" /><polygon class="fil4" points="2560,2164 1836,2391 1304,3893 2552,2922" /><path class="fil5 str0" d="M2560 28l452 1528 1580 -52 -1313 902 537 1487 -1264 -971 -1248 971 532 -1502 -1308 -887 1593 42 439 -1518zm-439 1518l439 618 452 -608m267 850l-719 -242 -8 758m8 -758l-724 227" /><path class="fil2 str0" d="M4726 2120c0,1213 -984,2197 -2198,2197 -1213,0 -2197,-984 -2197,-2197 0,-180 21,-355 62,-523 -232,379 -365,825 -365,1302 0,1381 1119,2500 2500,2500 1381,0 2501,-1119 2501,-2500 0,-477 -134,-923 -366,-1302 41,168 63,343 63,523z" /><path class="fil6" d="M570 1336l-86 0 -12 41 -77 0 92 -245 83 0 92 245 -80 0 -12 -41zm-16 -53l-27 -88 -26 88 53 0z" /><path class="fil6" d="M4473 1254c0,-40 11,-71 34,-93 22,-22 53,-33 93,-33 41,0 72,11 94,32 22,22 33,53 33,92 0,29 -5,53 -14,71 -10,18 -24,32 -42,43 -18,10 -41,15 -68,15 -28,0 -51,-5 -69,-13 -18,-9 -33,-23 -44,-42 -11,-19 -17,-43 -17,-72zm76 1c0,24 5,42 14,53 9,11 22,16 37,16 17,0 29,-5 38,-16 9,-10 14,-29 14,-57 0,-23 -5,-40 -14,-50 -10,-11 -22,-16 -38,-16 -16,0 -28,5 -37,16 -9,11 -14,29 -14,54z" /></g></svg>

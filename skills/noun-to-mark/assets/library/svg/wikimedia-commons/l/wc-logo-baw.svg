@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" data-name="Livello 1" viewBox="0 0 224.993 45.001"><defs><style>
+      .cls-1 {
+        fill: #99163e;
+      }
+    </style></defs><g transform="matrix(1.4,0,0,1.4,0.004,0)" style="fill:#000000"><polygon class="cls-1" points="130.37,17.31 136.07,32.15 148.54,32.15 160.89,0 147.97,0 142.31,14.76 136.64,0 124.1,0 119.51,11.96 125.97,28.78" transform="translate(-0.139)" style="fill:#000000" /><polygon class="cls-1" points="124.67,32.15 124.89,31.59 112.77,0 99.85,0 112.19,32.15" transform="translate(-0.139)" style="fill:#000000" /><polygon class="cls-1" points="88.24,19.09 74.94,19.09 72.63,25.12 90.55,25.12 93.25,32.15 106.17,32.15 93.82,0 67.2,0 54.85,32.15 67.77,32.15 77.8,6.03 83.22,6.03" transform="translate(-0.139)" style="fill:#000000" /><path class="cls-1" d="m 12.051,19.09 h 24.61 a 3.52,3.52 0 1 1 0.75,7 3.14,3.14 0 0 1 -0.75,0 h -22.6 v 6 h 28.64 a 9.55,9.55 0 0 0 5.79,-17.09 9.53,9.53 0 0 0 -7.81,-15 H -0.009 V 32.15 H 12.051 Z m 0,-13.09 h 22.6 a 3.52,3.52 0 0 1 0,7 h -22.6 z" style="fill:#000000" /></g></svg>

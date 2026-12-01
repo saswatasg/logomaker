@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 81.5 531.572 586.816"><defs><clipPath><rect width="469.329" height="456.038" x="88.051" y="63.762" style="fill:#c0c0c0;fill-opacity:1;stroke:#ffffff;stroke-width:0.40000001;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" /></clipPath></defs><style type="text/css"> 
+/*
+ * Below are Cascading Style Sheet (CSS) definitions in use in this file,
+ * which allow easily changing how countries are displayed.
+ *
+ */
+
+/*
+ * circles around small countries
+ *
+ * Change opacity to 1 to display all circles.
+ *
+ */
+.circlexx
+{
+   opacity:0;
+   fill:#E0E0E0;
+   stroke:black;
+   stroke-width:0.5;
+}
+
+/*
+ * Smaller circles around French DOMs and Chinese SARs
+ *
+ * Change opacity to 1 to display all subnational circles.
+ *
+ */
+.subxx
+{
+   opacity:0;
+   stroke-width:0.3;
+}
+
+/*
+ * land
+ */
+.landxx
+{
+   fill: #E0E0E0;
+   stroke:#fff;
+   stroke-width:0.5;
+}
+
+/*
+ * Styles for coastlines of islands with no borders
+ */
+.coastxx
+{
+   stroke-width: 0.3;
+}
+
+/*
+ * Additional style rules
+ *
+ * The following are examples of colouring countries.  You can substitute these with your own styles to colour the countries on the map.
+ *
+ * Color a few countries:
+ *
+ * .gb, .au, .nc
+ * {
+ *    fill:       #ff0000;
+ * }
+ *
+ * Color a few small country circles (and the countries):
+ *
+ * .ms, .ky
+ * {
+ *    opacity:    1;
+ *    fill:       #ff0000;
+ * }
+ *
+ */
+
+/*
+ * Antarctica
+ */
+.aq
+{
+   fill:#e6e6e6;
+}
+
+/*
+ * Sea
+ */
+.ocean
+{
+   opacity: 1;
+   color: #000;
+   fill:#fff;
+   stroke:#000;
+   stroke-width:0.5;
+   stroke-miterlimit:1;
+}
+
+.lake
+{
+   fill:white;
+   fill-opacity:1;
+   stroke:none;
+}
+
+</style><g style="fill:#cdc3cc;fill-opacity:1;stroke:#ffffff;stroke-width:0.50115782;stroke-miterlimit:3.98039222;stroke-dasharray:none" transform="translate(862.775,493.4)" class="landxx coastxx us" /><g transform="translate(908.048,703.131)"><g transform="matrix(0.296,0,0,0.296,-618.757,-417.354)"><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m 168.291,-225.412 0,13.381 -0.785,70.002 39.576,0 c 1.212,-0.092 2.432,-0.152 3.668,-0.152 26.452,0 47.895,21.443 47.895,47.895 0,26.452 -21.443,47.895 -47.895,47.895 -1.227,0 -2.439,-0.062 -3.643,-0.152 l -40.596,0 c -0.308,30.429 -1.741,53.446 -5.82,77.5 l 65.447,0 c 71.794,0 129.994,-57.389 129.994,-128.184 0,-70.794 -58.2,-128.184 -129.994,-128.184 l -57.848,0 z" style="fill:#813c8f;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.7005198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m -198.34,-226.238 -1.6e-4,212.271 c -0.325,3.866 0,7.758 0,11.699 0,84.958 76.379,148.328 171.272,148.328 94.893,0 171.271,-63.371 171.271,-148.328 0,-3.969 0.33,-7.888 0,-11.781 l 1.2e-4,-212.189 -103.24,0 0,208.271 c 0.131,1.727 0.217,3.466 0.217,5.227 0,37.692 -30.556,68.248 -68.248,68.248 -37.692,0 -68.246,-30.556 -68.246,-68.248 0,-1.748 0.088,-3.474 0.217,-5.189 l 0,-208.309 z" style="fill:#df0209;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.04936099px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path d="M 125.951,243.584 C 83.51,366.737 7.838,423.833 -72.155,471.882 l 198.106,0 z" style="fill:#019839;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.88436198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path d="m -772.741,623.311 2.04,173.062 c 1.457,60.791 52.638,90.283 104.892,89.796 52.168,-0.487 105.406,-30.854 111.301,-89.796 l -1.02,-173.062 -69.077,0 1.02,175.032 c -2.068,42.887 -79.846,44.963 -78.791,2.04 l 1.02,-177.071 z" style="fill:#5a5a5c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.88436198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path d="m -510.051,623.311 0,256.708 65.619,-2e-5 -1.442,-147.102 85.089,147.102 67.783,0 0,-256.708 -64.177,0 0.721,142.776 -80.041,-142.776 z" style="fill:#5a5a5c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.88436198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path d="m -247.934,623.311 72.83,0 0,256.708 -72.83,0 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m 59.875,195.463 0,89 41.5,0 0,-0.023 a 34.494,44.5 0 0 0 0.369,0.023 34.494,44.5 0 0 0 34.494,-44.5 34.494,44.5 0 0 0 -34.494,-44.5 34.494,44.5 0 0 0 -0.369,0.018 l 0,-0.018 -41.5,0 z m 31.371,20.371 c 9.901,-0.121 19.829,1.483 21.254,23.629 0.24,25.091 -17.461,24.434 -28.25,24.75 l 0.25,-48.25 c 2.177,0.019 4.461,-0.101 6.746,-0.129 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m 167,195.463 -26.5,89 24.5,0 4.5,-18.75 23.75,0 5.5,18.75 25.25,0 -26.5,-89 -30.5,0 z m 14.75,20 7.25,29.25 -14.5,-0.25 7.25,-29 z" style="fill:#5a5a5c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /><path d="m 362.276,623.311 0,256.708 119.701,0 0,-0.068 a 99.493,128.354 0 0 0 1.065,0.068 99.493,128.354 0 0 0 99.494,-128.354 99.493,128.354 0 0 0 -99.494,-128.354 99.493,128.354 0 0 0 -1.065,0.051 l 0,-0.051 -119.701,0 z m 90.486,58.758 c 28.559,-0.35 57.194,4.278 61.304,68.154 0.693,72.371 -50.363,70.476 -81.483,71.388 l 0.721,-139.17 c 6.28,0.056 12.868,-0.291 19.458,-0.372 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m -155.35,315.211 0,0.002 -2.15,0 0,78 11,0 0,-33.75 25.75,0.373 0,-0.107 c 9.613,-1.093 17.125,-10.505 17.125,-21.955 0,-11.45 -7.512,-20.86 -17.125,-21.953 l 0,-0.109 -1.875,0 -23.875,-0.365 0,-0.133 -8.723,0 -0.127,-0.002 z m 8.85,8.896 21.348,0.354 0,0.035 c 5.572,0.005 10.087,5.947 10.088,13.275 4.1e-4,7.329 -4.515,13.273 -10.088,13.277 l 0,0.037 -21.348,-0.354 0,-26.625 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m -63.875,314.807 c -17.191,0 -31.127,11.259 -31.127,38.828 -4e-6,29.819 13.936,38.83 31.127,38.83 17.191,0 30.908,-11.26 31.127,-38.83 0.205,-25.819 -13.936,-38.828 -31.127,-38.828 z m 0,7.695 c 11.762,0 21.437,10.428 21.297,31.123 -0.15,22.099 -9.535,31.123 -21.297,31.123 -11.762,0 -21.297,-7.221 -21.297,-31.123 0,-22.098 9.535,-31.123 21.297,-31.123 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:0.34199595;stroke-miterlimit:4;stroke-dasharray:none" /><path d="m -351.518,968.71 0,0.006 -6.202,0 0,224.98 31.728,0 0,-97.347 74.272,1.076 0,-0.31 c 27.729,-3.154 49.395,-30.3 49.395,-63.326 0,-33.027 -21.666,-60.167 -49.395,-63.321 l 0,-0.315 -5.408,0 -68.864,-1.053 0,-0.383 -25.159,0 z m 25.525,25.661 61.574,1.02 0,0.101 c 16.072,0.014 29.096,17.153 29.097,38.291 0.001,21.141 -13.023,38.283 -29.097,38.297 l 0,0.107 -61.574,-1.02 0,-76.796 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m 251.338,315.211 0,0.002 -2.15,0 0,78 11,0 0,-33.75 17.102,0.248 17.211,33.502 10.75,0 -17.721,-33.754 c 8.837,-1.893 15.533,-10.876 15.533,-21.686 0,-11.45 -7.512,-20.86 -17.125,-21.953 l 0,-0.109 -1.875,0 -23.875,-0.365 0,-0.133 -8.723,0 -0.127,-0.002 z m 8.85,8.896 21.348,0.354 0,0.035 c 5.572,0.005 10.087,5.947 10.088,13.275 3.4e-4,7.329 -4.515,13.273 -10.088,13.277 l 0,0.037 -21.348,-0.354 0,-26.625 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path d="m -31.694,968.401 0,174.141 c -0.603,17.23 -30.135,23.894 -52.257,23.894 -22.128,0 -52.387,-8.832 -52.265,-23.905 l 0,-173.921 -30.325,-3.7e-4 0,176.485 0,0.327 0.012,0 c 0.291,27.527 37.146,48.275 82.579,48.275 45.548,0 82.479,-20.86 82.585,-48.484 l 0.006,0 0,-0.118 0,-176.693 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path d="m 55.284,968.609 30.286,0 0,225.087 -30.286,0 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path d="m 66.822,1167.737 116.817,0 0,25.959 -116.817,0 z" style="fill:#5a5a5c;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none" /><path transform="matrix(2.884,0,0,2.884,-306.703,59.527)" d="m 198.5,315.213 -24.5,78 10,0 8,-24 27,0 7.5,24 11.75,0 -26,-78 -13.75,0 z m 6.75,9.25 11.5,36 -22.75,0 11.25,-36 z" style="fill:#5a5a5c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" /></g></g></svg>

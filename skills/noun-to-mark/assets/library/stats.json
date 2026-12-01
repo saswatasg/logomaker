@@ -1,0 +1,60 @@
+{
+  "built": "2026-12-01",
+  "total": 28780,
+  "by_source": {
+    "wikimedia-commons": 22466,
+    "simple-icons": 3192,
+    "gilbarbara-logos": 2079,
+    "devicon": 1043
+  },
+  "by_shape": {
+    "wide": 17389,
+    "square": 11219,
+    "tall": 172
+  },
+  "by_industry": {
+    "tech": 4818,
+    "media": 3600,
+    "sports": 2124,
+    "education": 1759,
+    "transport": 1716,
+    "finance": 1412,
+    "non-profit": 1363,
+    "industry & manufacturing": 1269,
+    "music & entertainment": 1268,
+    "retail": 924,
+    "politics": 885,
+    "aviation": 754,
+    "food & drink": 692,
+    "government": 677,
+    "health": 512,
+    "gaming": 462,
+    "energy": 325,
+    "hospitality & travel": 312,
+    "science & research": 309,
+    "fashion & beauty": 233,
+    "telecom": 216,
+    "real estate & construction": 203,
+    "military": 188,
+    "automotive": 174,
+    "religion": 124,
+    "agriculture": 59
+  },
+  "without_industry": 6028,
+  "countries": 149,
+  "by_colour": {
+    "black": 12764,
+    "blue": 9053,
+    "red": 6788,
+    "white": 5326,
+    "green": 2791,
+    "grey": 2503,
+    "orange": 2377,
+    "yellow": 2175,
+    "teal": 1510,
+    "pink": 1217,
+    "purple": 560,
+    "brown": 173
+  },
+  "bytes": 243104196
+}
