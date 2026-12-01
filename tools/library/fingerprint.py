@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(HERE.parent.parent / "skills" / "noun-to-mark" / "scripts"))
+sys.path.insert(0, str(HERE.parent.parent / "skills" / "logomaker" / "scripts"))
 import svgkit  # noqa: E402
 import render  # noqa: E402
 from library import features  # noqa: E402

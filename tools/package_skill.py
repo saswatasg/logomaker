@@ -2,8 +2,8 @@
 """Zip the skill for Claude.ai / Claude Desktop upload (Settings → Capabilities → Skills).
 
   python3 tools/package_skill.py
-    → dist/noun-to-mark.zip       everything, including the logo library's SVG files
-    → dist/noun-to-mark-lite.zip  without the library SVGs (search, summaries and look-alike scores still work;
+    → dist/logomaker.zip       everything, including the logo library's SVG files
+    → dist/logomaker-lite.zip  without the library SVGs (search, summaries and look-alike scores still work;
                                   sheets can't show the reference logos) — for uploads with a size limit
 """
 import sys
@@ -11,7 +11,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "noun-to-mark"
+SKILL = ROOT / "skills" / "logomaker"
 SKIP = {"__pycache__", ".DS_Store"}
 
 
@@ -24,7 +24,7 @@ def build(out, lite):
                 continue
             if lite and rel.parts[:3] == ("assets", "library", "svg"):
                 continue
-            z.write(path, Path("noun-to-mark") / rel)
+            z.write(path, Path("logomaker") / rel)
             count += 1
     print("%s  (%d files, %.1f MB)" % (out, count, out.stat().st_size / 1e6))
 
@@ -32,8 +32,8 @@ def build(out, lite):
 def main():
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
-    build(dist / "noun-to-mark.zip", lite=False)
-    build(dist / "noun-to-mark-lite.zip", lite=True)
+    build(dist / "logomaker.zip", lite=False)
+    build(dist / "logomaker-lite.zip", lite=True)
     return 0
 
 

@@ -30,7 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import svgkit  # noqa: E402
 
-LIB = Path(os.environ.get("NOUN_TO_MARK_LIBRARY") or Path(__file__).resolve().parent.parent / "assets" / "library")
+LIB = Path(os.environ.get("LOGOMAKER_LIBRARY") or Path(__file__).resolve().parent.parent / "assets" / "library")
 FP = 16  # fingerprint grid
 _NIBBLE = bytes.maketrans(b"0123456789abcdef", bytes(range(16)))
 COLOURS = ["red", "orange", "yellow", "green", "teal", "blue", "purple", "pink", "brown", "black", "grey", "white"]

@@ -2,7 +2,7 @@
 """Assemble the final library inside the skill: SVG files, catalog.jsonl, fingerprints.tsv, stats.json.
 
   python3 -I tools/library/build_catalog.py --cleaned meta/cleaned-*.jsonl --features meta/features.jsonl \
-      --staging LIBRARY_STAGING --dest skills/noun-to-mark/assets/library
+      --staging LIBRARY_STAGING --dest skills/logomaker/assets/library
 
 Steps: drop logos that rendered blank; drop exact shape duplicates and same-brand near-duplicates (keeping the
 richer file); give developer collections the "tech" industry; let logos without an industry borrow it from a
@@ -19,7 +19,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(HERE.parent.parent / "skills" / "noun-to-mark" / "scripts"))
+sys.path.insert(0, str(HERE.parent.parent / "skills" / "logomaker" / "scripts"))
 from common import read_jsonl  # noqa: E402
 from library import colour_name, fp_bytes, similarity  # noqa: E402
 

@@ -1,6 +1,6 @@
 """Shared helpers for the library builder: polite HTTP with throttling and back-off, JSONL files, slugs.
 
-The builder is not part of the skill. It rebuilds `skills/noun-to-mark/assets/library/` from the open sources listed
+The builder is not part of the skill. It rebuilds `skills/logomaker/assets/library/` from the open sources listed
 in `tools/library/README.md`.
 """
 import http.client
@@ -17,7 +17,7 @@ from pathlib import Path
 # Wikimedia's User-Agent policy asks bulk clients for contact details; anonymous clients are throttled hard.
 # Set WIKIMEDIA_CONTACT (an email or URL) in your environment when running the builder. It's never stored in the repo.
 _CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
-USER_AGENT = "NounToMarkLibraryBuilder/1.0 (open-licence logo reference library%s)" % (
+USER_AGENT = "LogomakerLibraryBuilder/1.0 (open-licence logo reference library%s)" % (
     "; " + _CONTACT if _CONTACT else "")
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 

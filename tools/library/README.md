@@ -1,6 +1,6 @@
 # Rebuilding the reference library
 
-These scripts rebuild `skills/noun-to-mark/assets/library/` from its four open sources. They're for maintainers;
+These scripts rebuild `skills/logomaker/assets/library/` from its four open sources. They're for maintainers;
 the skill itself only needs the finished library. Everything is dependency-free Python 3. Fingerprinting needs
 Chrome or Chromium.
 
@@ -37,7 +37,7 @@ python3 -I $T/clean.py $WORK/staging-github/candidates.jsonl $WORK/raw-commons/c
     --lib $WORK/library --out $WORK/meta/cleaned.jsonl
 python3 -I $T/fingerprint.py $WORK/meta/cleaned.jsonl --lib $WORK/library --out $WORK/meta/features.jsonl
 python3 -I $T/build_catalog.py --cleaned $WORK/meta/cleaned.jsonl --features $WORK/meta/features.jsonl \
-    --staging $WORK/library --dest skills/noun-to-mark/assets/library
+    --staging $WORK/library --dest skills/logomaker/assets/library
 ```
 
 | Script | Does |

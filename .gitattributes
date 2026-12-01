@@ -1,5 +1,5 @@
 # The reference library is data: keep it out of language stats and diffs.
-skills/noun-to-mark/assets/library/** linguist-vendored
-skills/noun-to-mark/assets/library/svg/** -diff
-skills/noun-to-mark/assets/library/catalog.jsonl -diff
-skills/noun-to-mark/assets/library/fingerprints.tsv -diff
+skills/logomaker/assets/library/** linguist-vendored
+skills/logomaker/assets/library/svg/** -diff
+skills/logomaker/assets/library/catalog.jsonl -diff
+skills/logomaker/assets/library/fingerprints.tsv -diff

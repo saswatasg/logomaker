@@ -1,4 +1,4 @@
-# Noun to Mark: a designer's logo process, as an AI skill
+# LOGOMAKER: a designer's logo process, as an AI skill
 
 An **Agent Skill** that makes Claude (or any agent that supports skills) run a logo project the way a working brand
 designer runs it, with **you in the client's seat**. It asks the questions a designer asks a client. At every point
@@ -57,7 +57,7 @@ ask, just do it all"** and it runs straight through, logging every decision it m
 
 ## The reference library
 
-`skills/noun-to-mark/assets/library/` holds **28,780 real-world logos** as cleaned, safe SVG files, each with a
+`skills/logomaker/assets/library/` holds **28,780 real-world logos** as cleaned, safe SVG files, each with a
 catalog record (brand, industry, country, colours, proportions) and a shape fingerprint.
 
 | Source | Logos | Licence of the drawings | Covers |
@@ -85,7 +85,7 @@ The look-alike check compares a shape fingerprint (filled areas plus inner edges
 every logo. Random pairs of logos score about 40%. The same logo redrawn by two collections scores about 80%.
 
 **Every logo in the library is a trademark of its owner** and is included only for study and comparison; see
-[TRADEMARKS.md](TRADEMARKS.md) and [the library's licences](skills/noun-to-mark/assets/library/LICENSES.md). The
+[TRADEMARKS.md](TRADEMARKS.md) and [the library's licences](skills/logomaker/assets/library/LICENSES.md). The
 skill never uses library logos as material for new work. To rebuild or extend the library, see
 [tools/library/README.md](tools/library/README.md).
 
@@ -96,22 +96,22 @@ skill never uses library logos as material for new work. To rebuild or extend th
 ### Claude Code: plugin marketplace (recommended)
 
 ```
-/plugin marketplace add saswatasg/noun-to-mark-logo-design
-/plugin install noun-to-mark@noun-to-mark-logo-design
+/plugin marketplace add saswatasg/logomaker
+/plugin install logomaker@logomaker
 ```
 
 ### Claude Code: manual
 
 ```bash
-git clone https://github.com/saswatasg/noun-to-mark-logo-design.git
-cp -r noun-to-mark-logo-design/skills/noun-to-mark ~/.claude/skills/noun-to-mark        # all projects
-# or: cp -r noun-to-mark-logo-design/skills/noun-to-mark .claude/skills/noun-to-mark   # this project only
+git clone https://github.com/saswatasg/logomaker.git
+cp -r logomaker/skills/logomaker ~/.claude/skills/logomaker        # all projects
+# or: cp -r logomaker/skills/logomaker .claude/skills/logomaker   # this project only
 ```
 
 ### Claude.ai / Claude Desktop
 
-Clone the repository and run `python3 tools/package_skill.py`. It builds `dist/noun-to-mark.zip` (about 98 MB, with
-the full logo library) and `dist/noun-to-mark-lite.zip` (about 6 MB, without the library's SVG files). Upload one
+Clone the repository and run `python3 tools/package_skill.py`. It builds `dist/logomaker.zip` (about 98 MB, with
+the full logo library) and `dist/logomaker-lite.zip` (about 6 MB, without the library's SVG files). Upload one
 under **Settings → Capabilities → Skills**.
 
 ### Codex CLI, Gemini CLI, Cursor and other agents
@@ -120,13 +120,13 @@ The skill uses the open **Agent Skills** format (a folder with a `SKILL.md`), so
 load it. Copy the folder into that agent's skills directory:
 
 ```bash
-cp -r noun-to-mark-logo-design/skills/noun-to-mark ~/.codex/skills/noun-to-mark      # Codex CLI
-cp -r noun-to-mark-logo-design/skills/noun-to-mark ~/.gemini/skills/noun-to-mark     # Gemini CLI
+cp -r logomaker/skills/logomaker ~/.codex/skills/logomaker      # Codex CLI
+cp -r logomaker/skills/logomaker ~/.gemini/skills/logomaker     # Gemini CLI
 ```
 
 ### ChatGPT and other chat apps
 
-If your ChatGPT plan supports skills, upload `noun-to-mark.zip`. Otherwise, create a **Project** (or a custom GPT),
+If your ChatGPT plan supports skills, upload `logomaker.zip`. Otherwise, create a **Project** (or a custom GPT),
 upload `SKILL.md` and the `references/` and `templates/` files as knowledge, and add the instruction *"Follow SKILL.md
 step by step and stop at every gate."* The questions and gates work in any chat. The scripts need an environment
 that can run Python; without one, the assistant shows its SVGs inline instead.
@@ -154,7 +154,7 @@ showing you anything.
 ## What's inside
 
 ```
-skills/noun-to-mark/
+skills/logomaker/
 ├── SKILL.md                     the process, the gates and the rules
 ├── references/
 │   ├── questions.md             the exact question at every gate, and how to handle answers
@@ -180,11 +180,11 @@ skills/noun-to-mark/
 ```
 
 **Requirements:** Python 3.8+. To render PNGs, any one of Google Chrome / Chromium / Edge, `rsvg-convert` (librsvg),
-`pip install cairosvg`, or Inkscape. Run `python3 skills/noun-to-mark/scripts/render.py --which` to see what you have.
+`pip install cairosvg`, or Inkscape. Run `python3 skills/logomaker/scripts/render.py --which` to see what you have.
 Without a renderer everything still works as SVG and HTML.
 
-**Size:** the logo library adds about 245 MB to the repository (28,780 small files), and `noun-to-mark.zip` is about
-98 MB. For uploads with a size limit, use `noun-to-mark-lite.zip` (about 6 MB), which leaves out the library's SVG
+**Size:** the logo library adds about 245 MB to the repository (28,780 small files), and `logomaker.zip` is about
+98 MB. For uploads with a size limit, use `logomaker-lite.zip` (about 6 MB), which leaves out the library's SVG
 files. Search, category summaries and look-alike scores
 still work; the sheets just can't show the reference logos.
 

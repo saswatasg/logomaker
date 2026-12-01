@@ -1,4 +1,4 @@
-"""Shared helpers for the noun-to-mark scripts. Dependency-free (Python 3.8+).
+"""Shared helpers for the logomaker scripts. Dependency-free (Python 3.8+).
 
 SVG string utilities (viewBox, inner content, recolouring, id prefixing, nesting), colour maths, and a tiny PNG
 reader/writer used for cropping, downscaling and measuring renders without Pillow.

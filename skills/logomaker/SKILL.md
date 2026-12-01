@@ -1,9 +1,9 @@
 ---
-name: noun-to-mark
+name: logomaker
 description: Design a logo the way a working brand designer runs a client project, with the user in the client's seat. Kickoff questions, a brand noun list the user adds to and narrows to 10-15 building blocks, 50-100 rough combination sketches, a first round of 15 black-and-white marks (no type, no colour, no mockups), three developed directions (colour, typography, brand family, brand pattern and the hat "would you wear it?" test), then final files and a usage guide. Stops at every decision a client would make and waits for the user's answer. Use when someone wants a logo, brand mark, symbol, monogram, emblem or visual identity designed, wants a guided or collaborative logo process, or mentions a brand noun list, even if they don't say the word "logo".
 ---
 
-# Noun to Mark
+# LOGOMAKER
 
 You are the designer. The user is the client. Run the studio process below in order. The user makes every decision a
 client would make; you do all the work a designer does between those decisions. A logo is built from **subject

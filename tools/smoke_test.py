@@ -15,7 +15,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS = ROOT / "skills" / "noun-to-mark" / "scripts"
+SCRIPTS = ROOT / "skills" / "logomaker" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import svgkit  # noqa: E402
 import render  # noqa: E402
@@ -57,7 +57,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--keep", default=None, help="write outputs here instead of a temp folder")
     a = ap.parse_args()
-    work = Path(a.keep) if a.keep else Path(tempfile.mkdtemp(prefix="noun-to-mark-"))
+    work = Path(a.keep) if a.keep else Path(tempfile.mkdtemp(prefix="logomaker-"))
     if work.exists() and a.keep:
         shutil.rmtree(work)
     work.mkdir(parents=True, exist_ok=True)
@@ -97,7 +97,7 @@ def main():
                                   'cy="128" r="116" fill="#F26B2A"/>%s</svg>'
                  % svgkit.nest(svgkit.recolor(DEMO["mark-02.svg"], "#F4F1EA"), 58, 58, 140, 140, "b-"))
     svgkit.write(d / "icon-small.svg", svgkit.recolor(DEMO["mark-02.svg"], "#1B1D1F"))
-    spec = json.loads((ROOT / "skills" / "noun-to-mark" / "templates" / "direction-spec.example.json")
+    spec = json.loads((ROOT / "skills" / "logomaker" / "templates" / "direction-spec.example.json")
                       .read_text(encoding="utf-8"))
     spec["mockups"] = ["card", "app-icon", "social", "sign", "tote"]
     svgkit.write(d / "spec.json", json.dumps(spec, indent=2))
@@ -128,7 +128,7 @@ def main():
             raise SystemExit("apple-touch-icon has the wrong size")
 
     # library.py (only when the library is present)
-    lib = ROOT / "skills" / "noun-to-mark" / "assets" / "library" / "catalog.jsonl"
+    lib = ROOT / "skills" / "logomaker" / "assets" / "library" / "catalog.jsonl"
     if lib.exists():
         print(run([SCRIPTS / "library.py", "stats"])[:400])
         out = run([SCRIPTS / "library.py", "search", "--shape", "square", "--limit", "5", "--format", "paths"])

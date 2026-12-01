@@ -1,5 +1,5 @@
 {
-  "name": "noun-to-mark-logo-design",
+  "name": "logomaker",
   "owner": {
     "name": "Saswata Subhra Sengupta",
     "url": "https://github.com/saswatasg"
@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "noun-to-mark",
+      "name": "logomaker",
       "source": "./",
       "description": "Design a logo the way a working brand designer runs a client project, with you as the client. Stops at every client decision.",
       "version": "1.0.0",
